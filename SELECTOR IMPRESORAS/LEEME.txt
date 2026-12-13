@@ -1,0 +1,1 @@
+Coloca aqui los archivos de tu selector HTML. El archivo principal debe llamarse index.html. Si se llama de otra forma, renombralo o cambia el enlace de INDEX.html. Conserva todos sus recursos y subcarpetas.
